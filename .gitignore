@@ -11,3 +11,6 @@ compile_commands.json
 
 # macOS
 .DS_Store
+
+# clangd cache
+.cache/
