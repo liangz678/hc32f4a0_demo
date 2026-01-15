@@ -153,4 +153,14 @@ clean:
 compdb:
 	bear -- $(MAKE) clean all
 
-.PHONY: all clean compdb
+# pyOCD 烧录和调试
+PYOCD_TARGET = hc32f4a0xi
+
+flash: $(BUILD)/$(TARGET).hex
+	$(E) "$(GREEN)[FLASH]$(RESET) $<"
+	$(Q)pyocd flash -t $(PYOCD_TARGET) $<
+
+debug:
+	pyocd gdbserver -t $(PYOCD_TARGET)
+
+.PHONY: all clean compdb flash debug
