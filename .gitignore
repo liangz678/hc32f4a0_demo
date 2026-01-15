@@ -1,0 +1,13 @@
+# Build output
+build/
+
+# Compile database
+compile_commands.json
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# macOS
+.DS_Store

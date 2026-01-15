@@ -1,0 +1,14 @@
+CompileFlags:
+  Add:
+    - -DHC32F4A0
+    - -DUSE_DDL_DRIVER
+    - -D__GNUC__
+    - --target=arm-none-eabi
+    - -ffreestanding
+    - -I/Users/liangzhen/Documents/Work/zyf/xhdemo/hc32f4a0_demo/include
+    - -I/Users/liangzhen/Documents/Work/zyf/xhdemo/hc32f4a0_demo/system
+    - -I/Users/liangzhen/Documents/Work/zyf/xhdemo/hc32f4a0_demo/libs/drivers/hc32_ll_driver/inc
+    - -I/Users/liangzhen/Documents/Work/zyf/xhdemo/hc32f4a0_demo/libs/drivers/cmsis/Include
+    - -I/Users/liangzhen/Documents/Work/zyf/xhdemo/hc32f4a0_demo/libs/drivers/cmsis/Device/HDSC/hc32f4xx/Include
+  Remove:
+    - -specs=*
